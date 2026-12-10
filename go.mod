@@ -3,9 +3,9 @@ module github.com/lmgarret/gotifacts
 go 1.26.8
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.9.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	golang.org/x/net v0.63.0
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
